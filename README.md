@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Ramesh M</h1>
 
 <p align="center">
-  🚀 Master of computer applications Graduate | 💻 Software Engineer  
+  🚀 Master of computer application MCA Graduate | 💻 Full stack Developer  
 </p>
 
 <p align="center">
@@ -13,6 +13,9 @@
   </a>
   <a href="https://www.linkedin.com/in/ramesh-m-758a111aa/">
     <img src="https://img.shields.io/badge/LinkedIn-Ramesh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a>
+    https://img.shields.io/badge/ramesh_kohli16-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white
   </a>
 </p>
 
