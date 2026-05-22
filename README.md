@@ -1,5 +1,122 @@
-- 👋 Hi, I’m Ramesh
-- 👀 I’m interested in MERN Full stack development.
-- 🌱 I’m currently learning Data structure and aglorithm.
-- 💞️ I’m looking to collaborate on Javascript,  React, Vue, HTML5 and CSS3 and Nodejs
-- 📫 You can reach me on my mail : rameshmanohar2001m@gmail.com
+<h1 align="center">👋 Hi, I'm Ramesh M</h1>
+
+<p align="center">
+  🚀 Master of computer applications Graduate | 💻 Software Engineer  
+</p>
+
+<p align="center">
+  <a href="https://portfolio-g6x7.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  </a>
+  <a href="mailto:rameshbradmandgl@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ramesh-m-758a111aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-Sri_Balakumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 💡 About Me
+
+Full-Stack Developer with 2+ years of experience building scalable and performance-driven web applications using JavaScript and TypeScript.
+
+Skilled in React.js, Next.js, Node.js, and Express.js, with experience developing clean frontend interfaces and robust backend systems for production environments.
+
+I actively use AI-powered development tools including GitHub Copilot, Google Gemini, Claude AI, Antigravity AI, and Kiro AI to enhance productivity, code quality, and development workflows.
+
+Focused on scalable architecture, performance optimization, and delivering maintainable, user-focused solutions in agile teams.
+
+---
+
+## 🎓 Education
+
+**MCA Master of computer application**
+📍 KLN College Of Engineering
+🗓️ 2021 - 2023
+📊 **Percentage: 77.5%**
+
+**B.C.A Bachelor of computer application**
+📍 Thiagarajar arts and science college
+🗓️ 2018 - 2021
+📊 **Percentage: 85.5%**
+
+---
+
+## 💼 Work Experience
+
+**Software Engineer — Odoo & Application Developer**
+🏢 Osiz technologies | 📍 Madurai, Kerala
+🗓️ Jan 2024 – Present
+
+
+  * 🔧 Strong expertise in React.js (Hooks, Redux), Node.js, Express.js, MongoDB, and SQL, with proven experience in building RESTful APIs, frontend–backend integration, and microservices-based architectures.
+• Developed modular React components using Hooks, Redux, and Tailwind CSS, enhancing UI consistency and reducing load time by 35%.
+* 🔗Built and integrated RESTful APIs using Express.js, improving backend efficiency and ensuring seamless frontend–backend communication.
+• Collaborated with cross-functional teams in Agile/Scrum environments, performing code reviews, CI/CD deployments, and API documentation with Postman and Swagger.
+• Implemented modular and reusable components, optimized database queries, and achieved 25% faster data retrieval with 15% lower API latency through performance tuning.
+
+---
+
+## 🛠️ Technical Skills
+
+### 👨‍💻 Programming Languages
+
+`Javascript`
+
+
+
+### 🌐 Web & Mobile Technologies
+
+`HTML` • `CSS` • `JavaScript` • `ReactJS` `Nodejs` `MongoDB`
+ 
+### 🗃️ Database Management
+
+`MySQL` • `MongoDB`
+
+### 🔧 Tools & Platforms
+
+`GitHub` • `REST APIs` • `Git` 
+
+### 🖥️ Operating System
+
+`Windows`
+
+### 🤝 Soft Skills
+
+`Communication` • `Time Management` • `Teamwork`
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sri-balakumar&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sri-balakumar&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sri-balakumar&bg_color=1e1e1e&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true"/>
+</p>
+
+---
+
+## 📫 Contact Me
+
+📱 Phone: +91 70102 51221
+
+📧 Email: [rameshbradmandgl@gmail.com](mailto:rameshbradmandgl@gmail.com)
+
+🌐 Portfolio: https://portfolio-g6x7.vercel.app/
+
+🔗 LinkedIn: https://www.linkedin.com/in/ramesh-m-758a111aa/
+
+---
+
+<p align="center">
+  ⭐ If you like my work, consider giving a star to my repositories!
+</p>
