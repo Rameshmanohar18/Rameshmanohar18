@@ -46,8 +46,8 @@ Focused on scalable architecture, performance optimization, and delivering maint
 
 ## 💼 Work Experience
 
-**Software Engineer — Odoo & Application Developer**
-🏢 Osiz technologies | 📍 Madurai, Kerala
+**Software Engineer — MERN Full stack Developer**
+🏢 Osiz technologies | 📍 Madurai, Tamilnadu
 🗓️ Jan 2024 – Present
 
 
