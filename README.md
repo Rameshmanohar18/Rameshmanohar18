@@ -69,12 +69,13 @@ Focused on scalable architecture, performance optimization, and delivering maint
 ### 👨‍💻 Programming Languages
 
 `Javascript`
+`Python`
 
 
 
 ### 🌐 Web & Mobile Technologies
 
-`HTML` • `CSS` • `JavaScript` • `ReactJS` `Nodejs` `MongoDB`
+`HTML` • `CSS` • `JavaScript` • `ReactJS` • `Nodejs` • `MongoDB` • `React Native`
  
 ### 🗃️ Database Management
 
@@ -109,17 +110,6 @@ Focused on scalable architecture, performance optimization, and delivering maint
 
 ## 📊 GitHub Stats
 
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rameshmanohar18&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rameshmanohar18&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rameshmanohar18&bg_color=1e1e1e&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true"/>
-</p> -->
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rameshmanohar18&theme=tokyonight&hide_border=true" height="170" />
 </p>
