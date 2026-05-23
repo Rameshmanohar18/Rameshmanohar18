@@ -148,6 +148,20 @@ Focused on scalable architecture, performance optimization, and delivering maint
 🔗 LinkedIn: https://www.linkedin.com/in/ramesh-m-758a111aa/
 
 ---
+# 🧩 Current Focus
+
+- 🔥 AI Systems & Automation 
+- ⚡ High-performance backend systems
+- 🤖 Voice-based AI Agents
+- 🧠 DevSecOps + AI integrations
+
+---
+
+# ⚡ Fun Fact
+
+>  I believe learning by building is the fastest way to grow as a developer 🚀 and  I don’t just write code — I build **systems that run businesses** 🚀
+
+---
 
 <p align="center">
   ⭐ If you like my work, consider giving a star to my repositories!
