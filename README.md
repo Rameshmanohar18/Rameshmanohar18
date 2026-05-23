@@ -125,7 +125,6 @@ Focused on scalable architecture, performance optimization, and delivering maint
 <p align="center">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rameshmanohar18&theme=tokyonight" />
 </p>
----
 
 ## 📫 Contact Me
 
