@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Ramesh M</h1>
 
 <p align="center">
-  🚀 Master of computer application MCA Graduate | 💻 Full stack Developer  
+  🚀 Master of computer application MCA Graduate | 💻 Full stack Developer (MERN) 
 </p>
 
 <p align="center">
