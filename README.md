@@ -80,17 +80,30 @@ Focused on scalable architecture, performance optimization, and delivering maint
 
 `MySQL` • `MongoDB`
 
-### 🔧 Tools & Platforms
+## 💻 Backend
+- Python (FastAPI, Django)
+- Node.js (Express / APIs)
 
-`GitHub` • `REST APIs` • `Git` 
 
-### 🖥️ Operating System
+## 🎨 Frontend
+- React.js / Next.js
+- TypeScript / JavaScript
+- PWA (Offline-first apps)
+- HTML/CSS
+- Tailwindcss
+- Bootstrap
+- Material UI
 
-`Windows`
+## ☁️ DevOps & Cloud
+- AWS (EC2, S3, Athena)
+- Docker & System Design
+- Nginx, CI/CD
 
-### 🤝 Soft Skills
-
-`Communication` • `Time Management` • `Teamwork`
+## 🗄️ Databases
+- PostgreSQL
+- MongoDB
+- MySQL
+- Redis
 
 ---
 
