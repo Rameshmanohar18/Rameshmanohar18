@@ -129,7 +129,7 @@ Focused on scalable architecture, performance optimization, and delivering maint
 
 📧 Email: [rameshbradmandgl@gmail.com](mailto:rameshbradmandgl@gmail.com)
 
-🌐 Portfolio: https://portfolio-g6x7.vercel.app/
+🌐 Portfolio: https://ramesh-m-fullstack-developer.netlify.app/
 
 🔗 LinkedIn: https://www.linkedin.com/in/ramesh-m-758a111aa/
 
