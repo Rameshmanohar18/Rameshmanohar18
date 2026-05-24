@@ -90,7 +90,7 @@ Focused on scalable architecture, performance optimization, and delivering maint
 - React.js / Next.js
 - TypeScript / JavaScript
 - PWA (Offline-first apps)
-- HTML/CSS
+- HTML5 and CSS3
 - Tailwindcss
 - Bootstrap
 - Material UI
