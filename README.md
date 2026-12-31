@@ -109,7 +109,6 @@ Participated in code reviews, API documentation, and CI/CD deployments.
 </p>
 
 🎓 Education
-
 Master of Computer Applications (MCA)
 
 KLN College of Engineering
@@ -132,20 +131,38 @@ Thiagarajar College
 <img src="https://github-profile-trophy.vercel.app/?username=rameshmanohar18&theme=tokyonight&no-frame=true&margin-w=10" />
 </p>
 
+📈 GitHub Contribution Activity
+
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rameshmanohar18&theme=tokyo-night&hide_border=true" />
+<a href="https://github.com/rameshmanohar18">
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=rameshmanohar18&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+alt="GitHub Activity Graph"
+width="100%"
+/>
+</a>
+</p>
+
+🔄 GitHub Contribution Calendar
+
+<p align="center">
+<img
+src="https://ghchart.rshah.org/409ba5/rameshmanohar18"
+alt="GitHub Contribution Chart"
+width="100%"
+/>
 </p>
 
 🎯 Currently Exploring
-🧠 Advanced LLM Applications and RAG Pipelines
-🤖 Agentic AI and Intelligent Automation
-🔗 LLM Integration with Full Stack Applications
-🎙️ Voice AI and Conversational Systems
-⚡ Scalable Backend Architecture
-🔐 AI-Powered DevSecOps
+🧠 Advanced LLM Applications and RAG Pipelines.
+🤖 Agentic AI and Intelligent Automation.
+🔗 LLM Integration with Full Stack Applications.
+🎙️ Voice AI and Conversational Systems.
+⚡ Scalable Backend Architecture.
+🔐 AI-Powered DevSecOps.
 📬 Let's Connect
 
-<p align="left">
+<p align="center">
 <a href="mailto:rameshbradmandgl@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
 </a>
@@ -157,19 +174,24 @@ Thiagarajar College
 </a>
 </p>
 
-📧 Email: rameshbradmandgl@gmail.com
+<p align="center">
+📧 <b>Email:</b> rameshbradmandgl@gmail.com
+<br/>
+🌐 <b>Portfolio:</b> https://portfolio-g6x7.vercel.app/
+<br/>
+💻 <b>GitHub:</b> https://github.com/rameshmanohar18
+</p>
 
-🌐 Portfolio: https://portfolio-g6x7.vercel.app/
-
-💻 GitHub: https://github.com/rameshmanohar18
+💭 My Developer Philosophy
 
 <p align="center">
-### 💭 My Developer Philosophy
+<i>"I don't just build applications; I build intelligent solutions that make a difference."</i>
+</p>
 
-"I don't just build applications; I build intelligent solutions that make a difference."
+<p align="center">
+<b>Learning · Building · Innovating · Growing 🚀</b>
+</p>
 
-Learning · Building · Innovating · Growing 🚀
-
+<p align="center">
 ⭐ Feel free to explore my repositories and support my work!
-
 </p>
