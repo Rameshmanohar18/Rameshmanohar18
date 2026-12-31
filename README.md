@@ -57,7 +57,7 @@ Software Engineer | MERN Full Stack Developer
 
 Osiz Technologies · Madurai, Tamil Nadu
 
-📅 January 2024 – Present
+<!-- 📅 January 2024 – Present
 
 Developed scalable web applications using React.js, Node.js, Express.js, MongoDB, and SQL.
 Built reusable and responsive UI components using React Hooks, Redux, and Tailwind CSS.
@@ -67,7 +67,7 @@ Optimized database queries, improving data retrieval performance by 25%.
 Reduced API latency by 15% through backend performance optimization.
 Worked with modular and microservices-based architectures.
 Collaborated with cross-functional teams in Agile/Scrum environments.
-Participated in code reviews, API documentation, and CI/CD deployments.
+Participated in code reviews, API documentation, and CI/CD deployments. -->
 🛠️ Tech Stack & Tools
 💻 Programming Languages
 
