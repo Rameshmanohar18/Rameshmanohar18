@@ -1,153 +1,175 @@
 👋 Hi, I'm Ramesh M
-
-<h3 align="center">🚀 LLM Engineer | AI-Powered Full Stack Developer | Generative AI Enthusiast</h3>
+🚀 LLM Engineer | AI-Powered Full Stack Developer
 
 <p align="center">
-Building intelligent applications by combining AI, LLMs, and modern full-stack technologies.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Exploring+LLMs+%26+Generative+AI;Full+Stack+Development+%7C+AI+Integration;Turning+Ideas+Into+Intelligent+Products" />
 </p>
 
 <p align="center">
 <a href="https://portfolio-g6x7.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel" />
 </a>
 <a href="mailto:rameshbradmandgl@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/ramesh-m-758a111aa/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=rameshmanohar18&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=rameshmanohar18&label=Profile%20Views&color=36BCF7&style=flat-square" />
 </p>
 
-💡 About Me
+💫 About Me
 
-I'm a Full Stack Developer and AI/LLM Engineering enthusiast with 2+ years of professional experience building scalable, high-performance web applications.
+I'm a Full Stack Developer with 2+ years of professional experience, passionate about building modern, scalable, and intelligent applications.
 
-My focus is evolving towards building AI-powered applications, LLM-integrated systems, intelligent automation, and next-generation software solutions.
+Currently focusing on LLM Engineering and AI-powered application development, combining my full-stack development experience with Generative AI to create smarter software solutions.
 
-I combine modern full-stack technologies with AI capabilities to develop applications that are not only functional but also intelligent, scalable, and user-focused.
+I enjoy exploring emerging technologies, solving real-world problems, and transforming ideas into production-ready applications.
 
-What I Work With
-🤖 LLM Engineering: LLM integrations, Prompt Engineering, AI-powered applications.
-🧠 Generative AI: Google Gemini, Claude AI, OpenAI integrations.
-🔗 AI Application Development: RAG-based applications, AI agents, workflow automation.
-💻 Full Stack Development: React.js, Next.js, Node.js, Express.js.
-⚡ Backend Engineering: REST APIs, microservices, database optimization.
-☁️ Cloud & DevOps: AWS, Docker, Nginx, CI/CD.
-
-I also leverage AI-assisted development tools such as GitHub Copilot, Claude AI, Gemini, Antigravity AI, and Kiro AI to improve development productivity and engineering workflows.
-
+🤖 Exploring Large Language Models (LLMs) and Generative AI.
+🧠 Building AI-powered applications and intelligent workflows.
+💻 Developing scalable frontend and backend architectures.
+⚡ Exploring AI Agents, RAG, and workflow automation.
+🚀 Continuously learning and building with emerging technologies.
 🧠 AI & LLM Engineering
 
-My current learning and development focus includes:
+<p>
+<img src="https://img.shields.io/badge/LLM-Engineering-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Generative-AI-blueviolet?style=flat-square" />
+<img src="https://img.shields.io/badge/Prompt-Engineering-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-Applications-green?style=flat-square" />
+<img src="https://img.shields.io/badge/AI-Agents-blue?style=flat-square" />
+</p>
 
-Large Language Model (LLM) integration.
-Prompt Engineering and Context Engineering.
-Retrieval-Augmented Generation (RAG).
-AI Agents and Agentic Workflows.
-Function Calling and Tool Integration.
-Conversational AI and Intelligent Chatbots.
-Voice-Based AI Assistants.
-AI Workflow Automation.
-Vector Databases and Semantic Search.
-Building AI-powered SaaS applications.
+Large Language Model (LLM) Integration
+Prompt Engineering and Context Engineering
+Retrieval-Augmented Generation (RAG)
+AI Agents and Agentic Workflows
+Conversational AI and Chatbots
+Voice-Based AI Assistants
+AI Workflow Automation
+OpenAI, Google Gemini, and Claude AI
 💼 Professional Experience
-Software Engineer — MERN Full Stack Developer
+Software Engineer | MERN Full Stack Developer
 
-Osiz Technologies | Madurai, Tamil Nadu
+Osiz Technologies · Madurai, Tamil Nadu
 
 📅 January 2024 – Present
 
 Developed scalable web applications using React.js, Node.js, Express.js, MongoDB, and SQL.
-Built reusable React components using Hooks, Redux, and Tailwind CSS.
-Improved frontend performance and reduced application load time by 35%.
+Built reusable and responsive UI components using React Hooks, Redux, and Tailwind CSS.
+Improved frontend performance, reducing application load time by 35%.
 Designed and integrated RESTful APIs for seamless frontend-backend communication.
 Optimized database queries, improving data retrieval performance by 25%.
 Reduced API latency by 15% through backend performance optimization.
-Worked with microservices-based architectures and modular application design.
-Collaborated with cross-functional teams using Agile/Scrum methodologies.
+Worked with modular and microservices-based architectures.
+Collaborated with cross-functional teams in Agile/Scrum environments.
 Participated in code reviews, API documentation, and CI/CD deployments.
-🛠️ Technical Skills
-🤖 AI & LLM Technologies
-
-LLM Integration Prompt Engineering RAG AI Agents Generative AI OpenAI API Google Gemini Claude AI AI Automation Conversational AI
-
+🛠️ Tech Stack & Tools
 💻 Programming Languages
 
-JavaScript TypeScript Python
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,python" />
+</p>
 
 🎨 Frontend Development
 
-React.js Next.js React Native HTML5 CSS3 Tailwind CSS Bootstrap Material UI PWA
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
+</p>
 
 ⚙️ Backend Development
 
-Node.js Express.js Python FastAPI Django REST APIs Microservices
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi" />
+</p>
 
-🗄️ Databases & Storage
+🗄️ Databases
 
-MongoDB PostgreSQL MySQL Redis Vector Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" />
+</p>
 
 ☁️ Cloud & DevOps
 
-AWS EC2 AWS S3 AWS Athena Docker Nginx CI/CD System Design
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,git,github" />
+</p>
 
-🧰 Development Tools
+🤖 AI Development Tools
 
-Git GitHub Postman Swagger GitHub Copilot Claude AI Google Gemini Kiro AI Antigravity AI
+<p>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+</p>
 
 🎓 Education
 
 Master of Computer Applications (MCA)
 
-KLN College of Engineering | 2021 – 2023
+KLN College of Engineering
 
-Percentage: 77.5%
+2021 – 2023 | 77.5%
 
 Bachelor of Computer Applications (BCA)
 
-Thiagarajar College | 2018 – 2021
+Thiagarajar College
 
-Percentage: 85.5%
+2018 – 2021 | 85.5%
 
-🚀 Current Focus
-🤖 Building AI-powered full-stack applications.
-🧠 Exploring LLM architecture and RAG pipelines.
-⚡ Developing intelligent AI agents and automation workflows.
-🎙️ Exploring voice-based AI assistants.
-🔗 Integrating LLMs with real-world business applications.
-☁️ Building scalable and high-performance backend systems.
-🔐 Exploring AI-driven DevSecOps solutions.
-📊 GitHub Activity
+📊 GitHub Statistics
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=rameshmanohar18&theme=tokyonight&hide_border=true" height="170"/>
+<img height="170" src="https://streak-stats.demolab.com?user=rameshmanohar18&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=rameshmanohar18&theme=tokyonight&no-frame=true&margin-w=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=rameshmanohar18&theme=tokyonight&no-frame=true&margin-w=10" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rameshmanohar18&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rameshmanohar18&theme=tokyo-night&hide_border=true" />
 </p>
 
-<p align="center">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rameshmanohar18&theme=tokyonight"/>
+🎯 Currently Exploring
+🧠 Advanced LLM Applications and RAG Pipelines
+🤖 Agentic AI and Intelligent Automation
+🔗 LLM Integration with Full Stack Applications
+🎙️ Voice AI and Conversational Systems
+⚡ Scalable Backend Architecture
+🔐 AI-Powered DevSecOps
+📬 Let's Connect
+
+<p align="left">
+<a href="mailto:rameshbradmandgl@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+</a>
+<a href="https://www.linkedin.com/in/ramesh-m-758a111aa/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://portfolio-g6x7.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-black?style=for-the-badge&logo=vercel" />
+</a>
 </p>
 
-📫 Let's Connect
 📧 Email: rameshbradmandgl@gmail.com
+
 🌐 Portfolio: https://portfolio-g6x7.vercel.app/
-🔗 LinkedIn: https://www.linkedin.com/in/ramesh-m-758a111aa/
+
 💻 GitHub: https://github.com/rameshmanohar18
-⚡ Developer Philosophy
-I don't just build applications; I build intelligent systems that solve real-world problems.
-Combining the power of AI with full-stack engineering to turn ideas into scalable, intelligent products. 🚀
 
 <p align="center">
-⭐ Feel free to explore my repositories and star projects you find interesting!
+### 💭 My Developer Philosophy
+
+"I don't just build applications; I build intelligent solutions that make a difference."
+
+Learning · Building · Innovating · Growing 🚀
+
+⭐ Feel free to explore my repositories and support my work!
+
 </p>
