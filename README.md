@@ -59,7 +59,7 @@ I enjoy exploring emerging technologies, solving real-world problems, and transf
 - OpenAI, Google Gemini, and Claude AI
 
 ---
-
+<!-- 
 ## 💼 Professional Experience
 
 ### Software Engineer | MERN Full Stack Developer
@@ -74,7 +74,7 @@ I enjoy exploring emerging technologies, solving real-world problems, and transf
 - Reduced API latency by 15% through backend performance optimization.
 - Worked with modular and microservices-based architectures.
 - Collaborated with cross-functional teams in Agile/Scrum environments.
-- Participated in code reviews, API documentation, and CI/CD deployments.
+- Participated in code reviews, API documentation, and CI/CD deployments. -->
 
 ---
 
